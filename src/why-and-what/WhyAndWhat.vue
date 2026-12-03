@@ -102,7 +102,7 @@ const missing = (p: Policy) =>
     <a href="#" class="text-sm text-muted underline-offset-4 hover:text-ink hover:underline"
       >All tools</a
     >
-    <h1 class="mt-4 text-4xl font-semibold tracking-tight">Why and What</h1>
+    <h1 class="mt-4 text-4xl font-semibold tracking-tight">4x4 See-Saw</h1>
     <p class="mt-3 text-lg text-muted">
       Sort each policy by why it fits, on a two-by-two grid, and by what happens to costs, on a
       scale.

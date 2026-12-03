@@ -18,7 +18,7 @@ addEventListener("hashchange", () => (hash.value = location.hash));
           class="group block py-5 focus-visible:outline-2 focus-visible:outline-ink"
         >
           <span class="text-lg font-semibold decoration-2 underline-offset-4 group-hover:underline"
-            >Why and What</span
+            >4x4 See-Saw</span
           >
           <span class="mt-1 block text-muted"
             >Place policies on a why-grid and a what-happens scale.</span
