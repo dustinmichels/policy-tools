@@ -1,14 +1,20 @@
-:root {
-  font-family: system-ui, sans-serif;
-  color-scheme: light dark;
+@import "tailwindcss";
+
+/* palette taken from the reference figures in images/ */
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #1f2a24;
+  --color-muted: #5b625e;
+  --color-line: #d6d9d4;
+  --color-panel: #eef0ec;
+  --color-housing: #a0613a;
+  --color-housing-tint: #f3e3d6;
+  --color-transport: #3f6a8a;
+  --color-transport-tint: #dbe6ef;
+  --color-jobs: #5f7f68;
+  --color-jobs-tint: #dde7da;
 }
 
 body {
-  margin: 0;
-}
-
-main {
-  max-width: 48rem;
-  margin: 0 auto;
-  padding: 4rem 1.5rem;
+  @apply bg-white text-ink antialiased;
 }
