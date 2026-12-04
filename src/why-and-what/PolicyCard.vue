@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { Policy } from "./presets";
 
-defineProps<{ p: Policy }>();
+defineProps<{ p: Policy; hideNote?: boolean }>();
 </script>
 
 <template>
@@ -13,7 +13,7 @@ defineProps<{ p: Policy }>();
     <div class="flex items-start gap-2">
       <div class="min-w-0 flex-1">
         <div class="leading-snug font-semibold">{{ p.name }}</div>
-        <div v-if="p.note" class="text-sm leading-snug text-muted">{{ p.note }}</div>
+        <div v-if="p.note && !hideNote" class="text-sm leading-snug text-muted">{{ p.note }}</div>
       </div>
       <slot />
     </div>

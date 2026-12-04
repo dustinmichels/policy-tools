@@ -59,7 +59,7 @@ export function maHTBoard(): Board {
     },
     quadrants: [
       { title: "Build housing" },
-      { title: "Capitalize" },
+      { title: "Capitalize & Protect" },
       { title: "Connect and Develop" },
       { title: "Add transit" },
     ],
